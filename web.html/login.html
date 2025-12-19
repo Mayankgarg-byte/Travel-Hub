@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link> 
+
+    <style>
+        body{
+          background-image:url("https://4.bp.blogspot.com/-bGTdyxNA7Do/VrnTsslshYI/AAAAAAAAJiM/rPeuyXCHAPg/s640/How-to-Choose-Travel-Destination1.jpg");
+
+        }
+        .div_1 {
+           
+            width: 420px;
+            border: 3px solid black;
+            margin: 200px auto;
+            padding: 20px;
+           background-image:radial-gradient(rgb(162, 162, 178) 60%,rgb(26, 26, 136));
+            box-shadow: 3px 3px 12px 1px black;
+            border-radius: 9px;
+
+
+        }
+
+        .head {
+            text-align: center;
+            color: black;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"], 
+        input[type="password"]
+         {
+            width: 90%;
+            padding: 10px;
+            border: 1px solid gray;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+
+        .button {
+            width: 100%;
+            margin-top: 15px;
+            background:rgb(102, 63, 102);
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .button:hover {
+            background: darkblue;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body >
+        <div class="div_1">
+        <h2 class="head">Login Page</h2>
+
+        <form>
+            <input type="text" placeholder="Enter Email" required><br><br>
+            <input type="password" placeholder="Enter Password" required>
+            
+
+            <input type="submit" class="button" value="Login">
+        </form>
+
+        <p>Don't have an account? <a href="signup.html">Sign Up</a></p>
+    </div>
+
+</body>
+</html>

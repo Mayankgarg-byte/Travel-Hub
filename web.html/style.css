@@ -1,0 +1,151 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f0f0f0;
+}
+.logo{
+    color: black;
+    font-weight: bold;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: lightblue;
+    color: #fff;
+}
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+.navbar ul li a{
+    text-decoration: none;
+    font-size: 18px;
+    color: black; 
+}
+
+.hero {
+    background: url('https://via.placeholder.com/1200x400') center/cover;
+    padding: 70px;
+    color: white;
+    text-align: center;
+    background-image:url("https://plus.unsplash.com/premium_photo-1661962660197-6c2430fb49a6?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dHJhdmVsJTIwZGVzdGluYXRpb258ZW58MHx8MHx8fDA%3D");
+}
+.destinations {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .destination-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+
+        .destination-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .destination-img {
+            width: 100%;
+            height: 250px;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .taj-mahal { background-image: url('https://media.istockphoto.com/id/1208049833/photo/amazing-view-on-the-taj-mahal-in-sunset-light-with-reflection-in-water-the-taj-mahal-is-an.jpg?s=612x612&w=0&k=20&c=rNo7Q1k7SSaH6T09HShS57X9dw2QkuRBcnP2dNxAGIE='); }
+        .kashmir { background-image: url('https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=800&q=80'); }
+        .goa { background-image: url('https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800&q=80'); }
+        .jaipur { background-image: url('https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800&q=80'); }
+        .kerala { background-image: url('https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800&q=80'); }
+        .varanasi { background-image: url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=800&q=80'); }
+
+        .destination-info {
+            padding: 1.5rem;
+        }
+
+        .destination-info h3 {
+            margin-bottom: 0.5rem;
+            color: #000080;
+        }
+        .features {
+            background: linear-gradient(rgba(255,255,255,0.95), rgba(255,255,255,0.95)),
+                        url('https://images.unsplash.com/photo-1548013146-72479768bada?w=1600&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            padding: 4rem 2rem;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .feature-item {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            transition: transform 0.3s;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .feature-item:hover {
+            transform: scale(1.05);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+.content {
+    padding: 40px;
+    background: white;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.form-container {
+    background: white;
+    width: 350px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 10px;
+}
+.form-container input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+}
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background: #0A66C2;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
